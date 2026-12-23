@@ -21,7 +21,7 @@
 | meeting-eval-update.zip.age | 保留数据更新用的加密包，工具自动下载 |
 | SHA256SUMS.txt | 本次发行的文件校验值 |
 
-只需下载自己平台的工具并按操作步骤运行。GitHub 的 Code → Download ZIP 和 Source code 仅包含下载说明。没有额外的 Python、Node 或 GitHub CLI 安装要求。正式使用需要本人配置相应服务。
+首次安装和升级都请下载最新正式版中对应平台的工具。每个工具只下载与自身版本一致的加密包。GitHub 的 Code → Download ZIP 和 Source code 仅包含下载说明。没有额外的 Python、Node 或 GitHub CLI 安装要求。正式使用需要本人配置相应服务。
 
 旧用户请保留原安装目录。支持五种 2026 年 12 月的 Mac 与 Windows 通用免安装版，以及从 v1.0.0 起使用相同运行组件的版本。其他版本请联系维护者。更新工具在本机备份旧程序和业务数据，运行时或发现程序被修改时会停止。不要将使用过的工作台、备份、密钥或报告上传到公开仓库。
 
